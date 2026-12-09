@@ -71,7 +71,7 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #cfeeff; fon
   <div id="fade"></div>
   <div id="modal"><div class="card" id="mCard"></div></div>
 </div>
-<script>window.IMETA = {"version":"1.1.1","built":"07.12.2026 21:55","credits":[["Idee, Konzept, Architektur, Projektleitung und Tests","M.G."],["Programmiert von","KI Claude Opus 5.5 (Anthropic)"]],"note":"Fluffis Eisinsel: Vorschule für Kinder ab 5 mit Fluffi, dem Pinguinmädchen. Teil der Flauschi-Lernapps (Konto auf diesem Gerät, Musik-Garten, Flauschi Land). Stimme: Piper Thorsten (CC0). Bildchen: Twemoji (CC BY 4.0). 3D mit three.js (MIT), Bäume und Steine aus den freien Kenney-Paketen (CC0). Keine Daten nach außen, keine Werbung, keine Käufe."};</script>
+<script>window.IMETA = {"version":"1.2.0","built":"09.12.2026 21:30","credits":[["Idee, Konzept, Architektur, Projektleitung und Tests","M.G."],["Programmiert von","KI Claude Opus 5.5 (Anthropic)"]],"note":"Fluffis Eisinsel: Vorschule für Kinder ab 5 mit Fluffi, dem Pinguinmädchen. Teil der Flauschi-Lernapps (Konto auf diesem Gerät, Musik-Garten, Flauschi Land). Stimme: Piper Thorsten (CC0). Bildchen: Twemoji (CC BY 4.0). 3D mit three.js (MIT), Bäume und Steine aus den freien Kenney-Paketen (CC0). Keine Daten nach außen, keine Werbung, keine Käufe."};</script>
 <script>/* Flauschi-Konto v1 – gemeinsames Punktekonto aller Flauschi-Lernapps (Klarinette, Englisch, Mathe, …).
    Vertrag: docs/FLAUSCHI_KONTO.md. Diese Datei wird in jede Lern-App unverändert kopiert (Prüfsumme vergleichen).
    Funktioniert nur, wenn alle Apps unter derselben Herkunft laufen: https://jaibai5.github.io/<app>/
@@ -364,8 +364,8 @@ root.FI = { APP, KEY, COL, CATS, GAMES, game, cat, catGames, ITEMS, PAGES, CHARS
 <script>/* Fluffi – Kern: Namensraum, Zufall, Spielstand, Stufenlogik, Ton, Sprache.
    Beim Laden wird kein DOM angefasst, damit die Tests die Logik in Node laden koennen. */
 var F = (typeof window !== 'undefined' ? window : globalThis).F = {};
-F.VERSION = '1.1.1';
-F.BUILD_DATE = '07.12.2026 21:55';   // wird von tools/build.mjs ersetzt
+F.VERSION = '1.2.0';
+F.BUILD_DATE = '09.12.2026 21:30';   // wird von tools/build.mjs ersetzt
 F.APP_INFO = {
   name: 'Fluffis Abenteuer',
   idea: 'M.G.',
@@ -1491,7 +1491,7 @@ F.EMOJI_SVG = {"🐶":"<svg class=\"emj-svg\" xmlns=\"http://www.w3.org/2000/svg
   });
 })();
 </script>
-<script src="stimme-309649a1.js"></script>
+<script src="stimme-18cac474.js"></script>
 <script type="module">import * as T from "./vendor/three-0.187.0/three.module.js"; window.THREE = T; window.dispatchEvent(new Event("three-ready"));</script>
 <script>/* Klarinetten-Abenteuer · 3D-Grundlage (v0.4, nur Testseite): three.js aus vendor/, Kenney-Modelle (CC0) aus assets/welt.bin.
    - K3D.ready: Promise -> true, wenn 3D läuft (WebGL da, Modelle geladen, nicht abgeschaltet), sonst false (dann bleibt alles 2D).
